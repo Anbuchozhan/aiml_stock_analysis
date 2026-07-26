@@ -1,0 +1,10 @@
+pandas
+numpy
+pyyaml
+sqlalchemy
+matplotlib
+seaborn
+streamlit
+plotly
+psycopg2-binary   # only needed if you point STOCK_DB_URL at PostgreSQL
+pymysql           # only needed if you point STOCK_DB_URL at MySQL
